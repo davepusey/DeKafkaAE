@@ -30,3 +30,15 @@ function dekafka(clip clip, int Xstart, int Ystart, int X, int Y, int Amount)
 ## Output
 
 Output can be found as `DeKafkaAE.aex` in `C:\Program Files\Adobe\Common\Plug-ins\7.0\MediaCore\davepusey`
+
+## Build Instructions
+
+* Create system environment variable `AE_PLUGIN_BUILD_DIR` pointing to `C:\Program Files\Adobe\Common\Plug-ins\7.0\MediaCore`
+
+* Give local Users group Modify access to above folder path
+
+* Install ImageMagick 7.1.2 "Q8 Dynamic" from [here](https://imagemagick.org/download/)
+
+* Ensure that "Install development headers for C and C++" is checked during installation.
+
+* Open `/src/DeKafkaAE/Win/DeKafkaAE.sln` in Visual Studio.

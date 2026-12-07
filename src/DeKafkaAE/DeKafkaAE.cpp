@@ -55,7 +55,7 @@ ParamsSetup (
 	PF_LayerDef		*output )
 {
 	PF_Err		err		= PF_Err_NONE;
-	PF_ParamDef	def;	
+	PF_ParamDef	def{};
 
 	AEFX_CLR_STRUCT(def);
 
@@ -152,13 +152,13 @@ Render (
 		//h /= 2;
 	}
 
-	PF_Rect maskRect;
+	PF_Rect maskRect{};
 	maskRect.left = A_long(x) - 2;
 	maskRect.top = A_long(y) - 2;
 	maskRect.right = A_long(x) + A_long(w) + 2;
 	maskRect.bottom = A_long(y) + A_long(h) + 2;
 
-	PF_EffectWorld maskWorld;
+	PF_EffectWorld maskWorld{};
 	AEFX_CLR_STRUCT(maskWorld);
 	ERR(PF_NEW_WORLD(A_long(w) + 4, A_long(h) + 4, NULL, &maskWorld));
 
